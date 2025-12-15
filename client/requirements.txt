@@ -1,0 +1,7 @@
+langchain
+langchain-community
+langchain-google-genai
+langgraph
+httpx
+google-cloud-secret-manager
+chainlit
