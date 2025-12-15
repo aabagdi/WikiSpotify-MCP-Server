@@ -1,0 +1,5 @@
+mcp
+uvicorn
+httpx
+google-cloud-secret-manager
+wikipedia-api
