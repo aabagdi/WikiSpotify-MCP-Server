@@ -11,7 +11,7 @@ async def start():
     the session state to store the agent instance and conversation history.
 
     Session state:
-    - agent: The LangGraph agent instance
+    - agent: The LangChain agent instance
     - message_history: List of (role, content) tuples for conversation context
     """
 

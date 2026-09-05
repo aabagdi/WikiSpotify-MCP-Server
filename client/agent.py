@@ -91,14 +91,14 @@ Always be helpful and provide interesting facts when relevant.
 
 def create_music_agent():
     """
-    Create and configure the LangGraph agent with tools and LLM.
+    Create and configure the LangChain agent with tools and LLM.
 
-    Initializes a ChatGoogleGenerativeAI model (Gemini 2.5 Flash) 
+    Initializes a ChatGoogleGenerativeAI model (Gemini 2.5 Flash)
     and registers all music-related tools (Wikipedia and Spotify)
     with the system prompt.
 
     Returns:
-        Configured LangGraph agent ready to process user queries
+        Configured LangChain agent ready to process user queries
     """
 
     tools = [
